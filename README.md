@@ -15,9 +15,7 @@ To better understand the function of song type repertoires and the mechanisms in
 
 This work was completed by John S. Anvik as an independent study under the supervision of Dr. John Zhang (Department of Mathematics and Computer Science) and Dr. David Logue (Department of Psychology). It builds on work completed during the Fall 2025 semester (Anvik, 2025). That study showed that models with inputs that sequentially described neighbours’ song types did not predict the next song type as accurately as those with inputs describing what songs a warbler heard from its neighbours since it last sang. Additionally, models involving neighbours’ song choice were not substantially more accurate than models that only included a warbler’s own previous song types, suggesting that the song type correlations between males are not accurately captured by any of our models’ input features.
 
-This project extends the previous semester’s work. Advances include a larger sample size
-
-(11 birds instead of 2), additional model input feature engineering designed to capture neighbours’ influence on song choice, and additional visualization and analysis of model results. Project code and documents are stored on the public GitHub repository jsanvik/birdsong, and the repository’s branches and commit history make clear what work has been completed during this semester’s independent study (Anvik, 2026).
+This project extends the previous semester’s work. Advances include a larger sample size (11 birds instead of 2), additional model input feature engineering designed to capture neighbours’ influence on song choice, and additional visualization and analysis of model results. Project code and documents are stored on the public GitHub repository jsanvik/birdsong, and the repository’s branches and commit history make clear what work has been completed during this semester’s independent study (Anvik, 2026).
 
 We predicted that models predicting song choice of birds with larger repertoires would be less accurate. Since song type matching decreases with distance (Logue et al, 2026), and based on findings from the previous semester’s project (Anvik, 2025), we predicted that model accuracy will increase when model inputs accurately reflect neighbours’ influence on song choice, but also that this increase will be less for birds geographically farther from their neighbours, such as those in the more spread out Centre neighbourhood.
 
@@ -50,17 +48,17 @@ Table 2. Focal Males
 | Neighbourhood | Male | Repertoire size (song types) | Nearest neighbour (m) | Farthest neighbour (m) | Mean distance from neighbour (m) |
 | --- | --- | --- | --- | --- | --- |
 | North (65 Total Song Types) | 1\. LbOW | 18 | YKY (48.9m) | RbDgY (92.4 m) | 67.4 m |
-| 2\. RbDgY | 21 | YKY (48.5m) | DgTbO (155.1 m) | 97.7 m |
-| 3\. YKY | 29 | RbDgY (48.5 m) | DgTbO (113.3 m) | 69.8 m |
-| 4\. TbTbLg | 19 | YKY (50.6 m) | RRO (125.9 m) | 85.1 m |
-| 5\. DgTbO | 28 |  |  |  |
-| 6\. RRO | 19 | LbOW (64.6 m) | RbDgY(128.0 m) | 98.4 m |
+| | 2\. RbDgY | 21 | YKY (48.5m) | DgTbO (155.1 m) | 97.7 m |
+| | 3\. YKY | 29 | RbDgY (48.5 m) | DgTbO (113.3 m) | 69.8 m |
+| | 4\. TbTbLg | 19 | YKY (50.6 m) | RRO (125.9 m) | 85.1 m |
+| | 5\. DgTbO | 28 |  |  |  |
+| | 6\. RRO | 19 | LbOW (64.6 m) | RbDgY(128.0 m) | 98.4 m |
 | Centre (77 Total Song Types) | 1\. TbWY | 17 | KRDg (55.9 m) | OPR (148.7 m) | 116.8 m |
-| 2\. KRDg | 26 | TbWY (55.9 m) | OPR (183.9 m) | 101.9 m |
-| 3\. OPR | 21 | TbWY (148.7 m) | DgTbO (274.3 m) | 214.6 m |
-| 4\. WLpTb | 21 | KRDg (86.9 m) | OPR (204.6 m) | 139.7 m |
-| 5\. KLgK | 19 | DgTbO (41.1 m) | OPR (261.4 m) | 131.3 m |
-| 6\. DgTbO | 28 |  |  |  |
+| | 2\. KRDg | 26 | TbWY (55.9 m) | OPR (183.9 m) | 101.9 m |
+| | 3\. OPR | 21 | TbWY (148.7 m) | DgTbO (274.3 m) | 214.6 m |
+| | 4\. WLpTb | 21 | KRDg (86.9 m) | OPR (204.6 m) | 139.7 m |
+| | 5\. KLgK | 19 | DgTbO (41.1 m) | OPR (261.4 m) | 131.3 m |
+| | 6\. DgTbO | 28 |  |  |  |
 
 ## Feature Engineering
 
@@ -237,17 +235,13 @@ Dice, L. R. (1945b). Measures of the amount of ecologic association between spec
 
 Greenwell BM & Boehmke B. C. (2020). Variable importance plots—an introduction to the vip package.” _The R Journal_, 12(1), 343–366.
 
-Hedley, R. W. (2016). Composition and sequential organization of song repertoires in Cassin’s vireo (Vireo cassinii). _Journal of Ornithology, 157_(1), 13–22.
-
-[https://doi.org/10.1007/s10336-015-1238-x](https://doi.org/10.1007/s10336-015-1238-x)
+Hedley, R. W. (2016). Composition and sequential organization of song repertoires in Cassin’s vireo (Vireo cassinii). _Journal of Ornithology, 157_(1), 13–22. [https://doi.org/10.1007/s10336-015-1238-x](https://doi.org/10.1007/s10336-015-1238-x)
 
 Kuhn, M., & Wickham, H. (2020). Tidymodels: A collection of packages for modeling and machine learning using tidyverse principles. [https://www.tidymodels.org](https://www.tidymodels.org/)
 
 Logue, D. M. (2021). Countersinging in birds. In M. Naguib, L. Barrett, S. D. Healy, J. Podos, L. W. Simmons, & M. Zuk (Eds.), _Advances in the study of behavior_ (Vol. 53, pp. 1–61). Academic Press. [https://doi.org/10.1016/bs.asb.2021.03.001](https://doi.org/10.1016/bs.asb.2021.03.001)
 
-Logue, D. M., Vazquez-Cardona, J., Huang, S., Petkau, H. R., Castaño, K. V., Rodríguez-Rivera, K. X., Sosa-Negrón, P., Patel, J. D., Lamisa, Ogundimu, O., Nelson, J., Mooney, R., & Bonnell, T. R. (2026). _Song type sharing, song type matching and collective themes in a dawn chorus communication network_. Animal Behaviour.
-
-https://doi.org/10.1016/j.anbehav.2026.123524
+Logue, D. M., Vazquez-Cardona, J., Huang, S., Petkau, H. R., Castaño, K. V., Rodríguez-Rivera, K. X., Sosa-Negrón, P., Patel, J. D., Lamisa, Ogundimu, O., Nelson, J., Mooney, R., & Bonnell, T. R. (2026). _Song type sharing, song type matching and collective themes in a dawn chorus communication network_. Animal Behaviour. https://doi.org/10.1016/j.anbehav.2026.123524
 
 R Core Team (2017). R: A language and environment for statistical computing. R Foundation for Statistical Computing. [https://www.R-project.org/.](https://www.r-project.org/)
 
